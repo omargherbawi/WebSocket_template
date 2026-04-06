@@ -2,15 +2,16 @@
 
 import 'package:flutter/material.dart';
 
+import 'features/crypto/di/trade_di.dart';
 import 'features/crypto/presentation/screens/trade_screen.dart';
 import 'features/forex/di/forex_injection.dart';
-import 'features/forex/presentation/pages/forex_screen.dart';
 import 'global_imports.dart';
  
 var logger = Logger(printer: PrettyPrinter(colors: true, printEmojis: true));
 
 void main() {
-  setupInjection(); 
+  registerTradeDependencies();
+  setupInjection();
   runApp(MyApp());
 }
 

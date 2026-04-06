@@ -12,7 +12,7 @@ import '../presentation/cubit/trade_cubit.dart';
 
 final getIt = GetIt.instance;
 
-void setupInjection() {
+void registerTradeDependencies() {
   // DataSource
   getIt.registerLazySingleton<TradeRemoteDataSource>(
     () => TradeRemoteDataSource(

@@ -2,8 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../core/dependencies/dependencies_injection.dart';
-import '../../../forex/presentation/cubit/forex_cubit.dart';
-import '../../data/model/Trade_model.dart';
 import '../../domain/entities/trade_entity.dart';
 import '../cubit/trade_cubit.dart';
 import '../cubit/trade_state.dart';
@@ -16,7 +14,7 @@ class TradeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return BlocProvider(
-      create: (_) =>  getIt<ForexCubit>()..startWatching(),
+      create: (_) => getIt<TradeCubit>()..startWatching(),
       child: Scaffold(
         appBar: AppBar(title: const Text('Live BTC/USDT Trades')),
         body: BlocBuilder<TradeCubit, TradeState>(
