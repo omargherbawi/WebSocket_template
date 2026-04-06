@@ -59,6 +59,7 @@ dependencies:
 
   # Notification
   onesignal_flutter: ^5.3.4
+  web_socket_channel: ^3.0.3
 
 
 dev_dependencies:
