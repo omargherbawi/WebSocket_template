@@ -26,7 +26,7 @@ class TradeRemoteDataSource {
         reconnect();
       },
       onDone: () {
-        disconnect();
+        reconnect();
       },
     );
   }
